@@ -1,0 +1,9 @@
+SYNTHETIC TEST FIXTURE - NOT A REAL GAUSSIAN CALCULATION
+ Charge = 0 Multiplicity = 1
+ NAtoms= 3
+ SCF Done: E(RB3LYP) = -100.000000 A.U. after 10 cycles
+ Optimization completed.
+ Frequencies -- -250.0 120.0 500.0
+ Thermal correction to Gibbs Free Energy= 0.030000
+ Sum of electronic and thermal Free Energies= -99.970000
+ Normal termination of Gaussian 16 at TEST DATE.

@@ -1,0 +1,5 @@
+SYNTHETIC TEST FIXTURE - NOT A REAL GAUSSIAN CALCULATION
+ Charge = 0 Multiplicity = 1
+ NAtoms= 3
+ SCF Done: E(RB3LYP) = -100.050000 A.U. after 10 cycles
+ Normal termination of Gaussian 16 at TEST DATE.
